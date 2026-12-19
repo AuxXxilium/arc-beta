@@ -1,5 +1,3 @@
-<center><img width="845" alt="arc_loader" src="https://github.com/AuxXxilium/arc/raw/page/docs/arc_loader.png?raw=true"></center>
-
 Arc Beta is a customized Redpill Loader for DSM 7.x (Xpenology) including upcoming features with enhanced hardwaresupport, addons, guided (semi-automated) installation and more. Multiple customization options are built-in. It is modified to run on different hardware (More information in wiki).
 
 * Arc and DSM are independent from each other! Arc is a Boothelper for DSM.
@@ -21,7 +19,7 @@ Arc Beta is a customized Redpill Loader for DSM 7.x (Xpenology) including upcomi
 
 * <a href="https://github.com/AuxXxilium/arc-beta">Arc Loader Beta</a> <- Beta Release of Arc
 
-* <a href="https://auxxxilium.github.io/arc">Arc Loader Custom</a> <- Loader with automated Installation
+* <a href="https://ndesk.xpenology.tech/#/docs">Arc Docs</a> <- Documentation in nDesk
 
 * <a href="https://xpenology.tech/wiki" target="_blank">FAQ & Wiki</a> <- Read me first!!!
 
